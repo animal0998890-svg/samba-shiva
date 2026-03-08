@@ -1,0 +1,15 @@
+[theme]
+# Primary accent color (Deep Forest Green for strong interactive elements)
+primaryColor = "#166534"
+
+# Background color (Extremely Light Green for all pages)
+backgroundColor = "#F0FDF4"
+
+# Secondary background (Slightly darker pale green for sidebar/cards)
+secondaryBackgroundColor = "#DCFCE7"
+
+# Text color (Deep dark green/almost black for maximum readability)
+textColor = "#064E3B"
+
+# Font family
+font = "sans serif"
